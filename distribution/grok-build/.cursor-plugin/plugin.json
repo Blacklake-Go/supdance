@@ -1,0 +1,13 @@
+{
+  "name": "supdance-studio",
+  "version": "0.1.0",
+  "description": "Use SupDance Studio projects, storyboards and media tools from Grok Build.",
+  "author": {
+    "name": "SupDance",
+    "email": "support@supdance.com"
+  },
+  "homepage": "https://www.supdance.com",
+  "logo": "assets/icon.png",
+  "skills": "skills",
+  "mcpServers": "mcp.json"
+}

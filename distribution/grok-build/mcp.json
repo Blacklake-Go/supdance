@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "supdance": {
+      "url": "https://www.supdance.com/ai-connect-grok/mcp",
+      "auth": {
+        "CLIENT_ID": "supdance-grok-build"
+      }
+    }
+  }
+}
