@@ -1,0 +1,6 @@
+- insert:
+    - id: supdance-studio
+      name: '@supdance/dsh-studio'
+      config:
+        url: "https://www.supdance.com/ai-connect-deepseek/mcp"
+        clientId: "supdance-deepseek-harness"

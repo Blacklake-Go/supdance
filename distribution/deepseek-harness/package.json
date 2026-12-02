@@ -1,0 +1,25 @@
+{
+  "name": "@supdance/dsh-studio",
+  "version": "0.1.1",
+  "description": "Create images, video and storyboard shots with your existing SupDance account.",
+  "type": "module",
+  "icon": "./icon.png",
+  "engines": {
+    "dsh": "0.2.3-alpha.3"
+  },
+  "exports": {
+    ".": "./connector.mjs",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "connector.mjs",
+    "cordis.patch.yml",
+    "icon.png"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
